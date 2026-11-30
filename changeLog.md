@@ -1,5 +1,8 @@
 ## Checkmate Change-Log
 
+###V06
+- New GUI (Dark/Bright)
+
 ###V034
 - Remove greyed out lines
 
