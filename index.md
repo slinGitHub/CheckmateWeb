@@ -1,6 +1,4 @@
-<img width="100" height="100" alt="PaypalLogo" src="https://github.com/user-attachments/assets/09407cc9-5376-42c3-8655-46047781aa08" />
-<img src="https://user-images.githubusercontent.com/53019596/114172661-3c119100-9936-11eb-826f-375bff51032b.png" width="100" height="100">
-
+<img width="100" height="100" alt="OwlCheck_Logo" src="https://github.com/user-attachments/assets/8dac5a3f-70e9-4dea-958a-025201349ae9" />
 
 ## Welcome to the Checkmate Homepage
 Checkmate was written to give you a fast overview of your current diabetic treatment status (Based on your Nightscout cloud data). 
