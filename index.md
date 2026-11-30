@@ -1,3 +1,4 @@
+<img width="1080" height="2424" alt="Screenshot_20261130-173520" src="https://github.com/user-attachments/assets/96e94a96-1f1e-4ba2-9d55-a1597a690771" />
 <img width="100" height="100" alt="OwlCheck_Logo" src="https://github.com/user-attachments/assets/8dac5a3f-70e9-4dea-958a-025201349ae9" />
 
 ## Welcome to the Checkmate Homepage
@@ -7,7 +8,7 @@ This project is published as open source.
 ### Download APK
 Download the latest Checkmate version here:    
  [CheckmateV06.apk(2026/11/30)](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV06.apk) 
-
+<img width="1080" height="2424" alt="Screenshot_20261130-173520" src="https://github.com/user-attachments/assets/f61a0f97-87d4-40aa-b42b-de630400abf3" />
 
 See Change-Log here: 
 [Checkmate Change-Log](changeLog.md)
@@ -37,6 +38,7 @@ See Change-Log here:
 - Glucose Mean Chart for 7/15/30/90 Days (press on white button)
 
 <img width="300" alt="Screenshot_20261130-173119" src="https://github.com/user-attachments/assets/e85934df-72ac-4bd0-968e-3b0671af41cb" />
+<img width="300" alt="Screenshot_20261130-173520" src="https://github.com/user-attachments/assets/3c786c27-ea69-4221-8234-66059b810274" />
 
 
 ### Checkmate Code Repository
