@@ -6,13 +6,14 @@ This project is published as open source.
 
 ### Download APK
 Download the latest Checkmate version here:    
-[CheckmateV05.apk(2026/07/10)](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV05.apk)  
+ [CheckmateV06.apk(2026/07/10)](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV06.apk) 
 
 
 See Change-Log here: 
 [Checkmate Change-Log](changeLog.md)
 
 (Old Releases)   
+[CheckmateV05.apk(2026/07/10)](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV05.apk) 
 [CheckmateV034.apk(2023/02/04)](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV034.apk)  
 [CheckmateV033.apk](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV033.apk)          
 [CheckmateV032.apk](https://github.com/slinGitHub/Checkmate/releases/download/2/CheckmateV032.apk)                    
